@@ -5,7 +5,7 @@
 <p align="center"><strong>Find a local AI app, install it, and launch it again without hunting through folders.</strong></p>
 
 <p align="center">
-  <a href="https://getgoingfast.pro/tray/download.php"><img src="docs/download.svg" width="304" alt="Download GGF Tray for Windows"></a>
+  <a href="https://github.com/gjnave/GGF-Tray-Downloads/releases/download/v1.6.4/GGF-Tray-Setup.exe"><img src="docs/download.svg" width="304" alt="Download GGF Tray for Windows"></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <a href="#check-your-download">Verify the file</a>
 </p>
 
-> **Early access** · Through December 18 at 7:45 a.m. Mountain, the installer is available to active Farm Hand members and above. Sign in on Get Going Fast to get the preview.
+> **Free to explore** · Search the catalog and use Help without an account. Link an active Farm Hand or higher membership for the full tray menu.
 
 ## Meet the little turquoise G
 
