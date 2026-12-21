@@ -5,11 +5,11 @@
 <p align="center"><strong>Find a local AI app, install it, and launch it again without hunting through folders.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/gjnave/GGF-Tray-Downloads/releases/download/v1.6.4/GGF-Tray-Setup.exe"><img src="docs/download.svg" width="304" alt="Download GGF Tray for Windows"></a>
+  <a href="https://github.com/gjnave/GGF-Tray-Downloads/releases/download/v1.7.1/GGF-Tray-Setup.exe"><img src="docs/download.svg" width="304" alt="Download GGF Tray for Windows"></a>
 </p>
 
 <p align="center">
-  <strong>Windows x64 &nbsp; · &nbsp; v1.6.4 &nbsp; · &nbsp; 19.1 MiB &nbsp; · &nbsp; Unsigned EXE</strong><br>
+  <strong>Windows x64 &nbsp; · &nbsp; v1.7.1 &nbsp; · &nbsp; 19.1 MiB &nbsp; · &nbsp; Unsigned EXE</strong><br>
   First setup downloads about 288 MiB of additional components.<br>
   <a href="https://getgoingfast.pro/tray/">Watch the 52-second tour</a> &nbsp; · &nbsp;
   <a href="https://gjnave.github.io/GGF-Tray-Downloads/#help">Get help</a> &nbsp; · &nbsp;
@@ -43,7 +43,7 @@ Use the **Download for Windows** button above. GitHub's automatic ZIP and tar ar
 This build is unsigned. Keep Windows protection on. If Windows blocks setup or the checksum differs, stop and contact Get Going Fast. The installer’s SHA-256 is
 
 ```text
-dcf72f82cbed8ff6124c3ffbb677f0f2a8b07cb1e078dfc0b75c69aec9417f40
+3eb9b781993893bb1ad6f2cd4201d1755e5485a8976d138673c5968b223324e4
 ```
 
 [Step-by-step instructions and common questions](https://getgoingfast.pro/tray/)
